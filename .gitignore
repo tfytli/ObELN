@@ -1,0 +1,9 @@
+node_modules/
+/main.js
+*.js.map
+.DS_Store
+data.json
+.demo-gen.cjs
+.test-bundle.cjs
+examples/ObELN-Demo-Vault/.obsidian/workspace.json
+examples/ObELN-Demo-Vault/.obsidian/workspace-mobile.json

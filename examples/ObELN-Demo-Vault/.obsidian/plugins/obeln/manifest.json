@@ -1,0 +1,10 @@
+{
+  "id": "obeln",
+  "name": "ObELN",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Modular Electronic Lab Notebook (ELN) for Obsidian: Project Board & Progress Notes, Experiment Tracking with Full-Content Search, Equipment, Protocols (SOP Snapshots), Reagents/Antibodies (RRID, Datasheets & 1-Click Paper Citation Export), and Sample Lineage.",
+  "author": "tfytli",
+  "authorUrl": "https://github.com/tfytli",
+  "isDesktopOnly": false
+}

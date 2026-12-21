@@ -1,0 +1,39 @@
+{
+  "name": "obeln",
+  "version": "0.1.0",
+  "description": "Modular Electronic Lab Notebook (ELN) for Obsidian: Project Board, Experiment Tracking with Full-Content Search, Equipment, Protocols, Reagents/Antibodies (RRID & Methods Citation Export), and Sample Lineage.",
+  "main": "main.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tfytli/ObELN.git"
+  },
+  "homepage": "https://github.com/tfytli/ObELN#readme",
+  "bugs": {
+    "url": "https://github.com/tfytli/ObELN/issues"
+  },
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "seed-demo": "esbuild scripts/generate-demo-vault.ts --bundle --platform=node --outfile=.demo-gen.cjs && node .demo-gen.cjs && rm -f .demo-gen.cjs",
+    "test": "esbuild tests/obeln.test.ts --bundle --platform=node --external:node:* --outfile=.test-bundle.cjs && node --test .test-bundle.cjs && rm -f .test-bundle.cjs"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "eln",
+    "electronic-lab-notebook",
+    "research",
+    "science",
+    "antibody",
+    "rrid"
+  ],
+  "author": "tfytli",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.24.2",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.7.2"
+  }
+}
